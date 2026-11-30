@@ -1,0 +1,113 @@
+{
+  "bodies": [
+    {
+      "id": "sun",
+      "displayName": "Sun",
+      "parentId": null,
+      "radiusMeters": 700000000.0,
+      "gravitationalParameterM3S2": 1.3271244004127942e20,
+      "meanOrbitRadiusMeters": 0.0,
+      "orbitInclinationDegrees": 0.0,
+      "meanAnomalyDegrees": 0.0,
+      "rotationPeriodSeconds": 2160000.0
+    },
+    {
+      "id": "mercury",
+      "displayName": "Mercury",
+      "parentId": "sun",
+      "radiusMeters": 2439700.0,
+      "gravitationalParameterM3S2": 2.2032e13,
+      "meanOrbitRadiusMeters": 57909050000.0,
+      "orbitInclinationDegrees": 7.005,
+      "meanAnomalyDegrees": 174.796,
+      "rotationPeriodSeconds": 5067360.0,
+      "orbit": {
+        "semiMajorAxisMeters": 57909050000.0,
+        "eccentricity": 0.205630,
+        "inclinationDegrees": 7.005,
+        "ascendingNodeDegrees": 48.331,
+        "argumentOfPeriapsisDegrees": 29.124,
+        "meanAnomalyAtEpochDegrees": 174.796
+      },
+      "appearance": { "skyColor": "746C62" }
+    },
+    {
+      "id": "venus",
+      "displayName": "Venus",
+      "parentId": "sun",
+      "radiusMeters": 6051800.0,
+      "gravitationalParameterM3S2": 3.24859e14,
+      "meanOrbitRadiusMeters": 108208000000.0,
+      "orbitInclinationDegrees": 3.39458,
+      "meanAnomalyDegrees": 50.115,
+      "rotationPeriodSeconds": 20996800.0,
+      "orbit": {
+        "semiMajorAxisMeters": 108208000000.0,
+        "eccentricity": 0.006772,
+        "inclinationDegrees": 3.39458,
+        "ascendingNodeDegrees": 76.680,
+        "argumentOfPeriapsisDegrees": 54.884,
+        "meanAnomalyAtEpochDegrees": 50.115
+      },
+      "appearance": { "skyColor": "F0E2BE" }
+    },
+    {
+      "id": "earth",
+      "displayName": "Earth",
+      "parentId": "sun",
+      "radiusMeters": 6371000.0,
+      "gravitationalParameterM3S2": 3.98600435507e14,
+      "meanOrbitRadiusMeters": 149598262000.0,
+      "orbitInclinationDegrees": 0.0,
+      "meanAnomalyDegrees": 358.617,
+      "rotationPeriodSeconds": 86164.1,
+      "orbit": {
+        "semiMajorAxisMeters": 149598023000.0,
+        "eccentricity": 0.0167086,
+        "inclinationDegrees": 0.00005,
+        "ascendingNodeDegrees": -11.26064,
+        "argumentOfPeriapsisDegrees": 114.20783,
+        "meanAnomalyAtEpochDegrees": 358.617
+      }
+    },
+    {
+      "id": "moon",
+      "displayName": "Moon",
+      "parentId": "earth",
+      "radiusMeters": 1737500.0,
+      "gravitationalParameterM3S2": 4.902800118e12,
+      "meanOrbitRadiusMeters": 384400000.0,
+      "orbitInclinationDegrees": 5.145,
+      "meanAnomalyDegrees": 135.27,
+      "rotationPeriodSeconds": 2360591.5,
+      "orbit": {
+        "semiMajorAxisMeters": 384399000.0,
+        "eccentricity": 0.0549,
+        "inclinationDegrees": 5.145,
+        "ascendingNodeDegrees": 125.08,
+        "argumentOfPeriapsisDegrees": 318.15,
+        "meanAnomalyAtEpochDegrees": 135.27
+      }
+    },
+    {
+      "id": "mars",
+      "displayName": "Mars",
+      "parentId": "sun",
+      "radiusMeters": 3389500.0,
+      "gravitationalParameterM3S2": 4.282837e13,
+      "meanOrbitRadiusMeters": 227939366000.0,
+      "orbitInclinationDegrees": 1.850,
+      "meanAnomalyDegrees": 19.373,
+      "rotationPeriodSeconds": 88642.66,
+      "orbit": {
+        "semiMajorAxisMeters": 227939366000.0,
+        "eccentricity": 0.0934,
+        "inclinationDegrees": 1.850,
+        "ascendingNodeDegrees": 49.558,
+        "argumentOfPeriapsisDegrees": 286.502,
+        "meanAnomalyAtEpochDegrees": 19.373
+      },
+      "appearance": { "skyColor": "C1683F" }
+    }
+  ]
+}

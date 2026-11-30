@@ -1,0 +1,37 @@
+{
+  "required": false,
+  "minVersion": "0.8.5",
+  "package": "dev.uf.plus.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "mixins": [
+    "ServerMoveCheckMixin",
+    "EarthRebaseLimitMixin",
+    "ExplorerInertiaMixin",
+    "ShipFreeMixin"
+  ],
+  "client": [
+    "IrisUniformMixin",
+    "IrisShadowMatrixMixin",
+    "IrisHorizonMixin",
+    "IrisWarpSurfaceMixin",
+    "IrisWarpHullMixin",
+    "IrisBloomMixin",
+    "IrisStarVisibilityMixin",
+    "FloatPoseMixin",
+    "EvaFirstPersonMixin",
+    "EvaChaseMixin",
+    "CelestialSkyRendererMixin",
+    "LevelRendererAccessor",
+    "GameRendererJitterMixin",
+    "SkyBrightnessMixin",
+    "SkyStarsBrightnessMixin",
+    "AuroraBrightnessMixin",
+    "FrustumWideMixin",
+    "SodiumViewportMixin",
+    "SkyBodiesCatalogMixin",
+    "SkyStarsColourMixin"
+  ]
+}

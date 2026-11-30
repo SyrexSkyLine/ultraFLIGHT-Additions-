@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+[[mods]]
+modId="ufplus"
+version="0.1.0"
+displayName="ultraFLIGHT Plus"
+description='''Free flight (F, mouse wheel speed) and Camera modes Default/HDR/Custom for ultraFLIGHT.'''
+[[mixins]]
+config="ufplus.mixins.json"
+
+[[dependencies.ufplus]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.235,)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.ufplus]]
+modId="ultraflight"
+type="required"
+versionRange="[0.3.7,)"
+ordering="AFTER"
+side="BOTH"
