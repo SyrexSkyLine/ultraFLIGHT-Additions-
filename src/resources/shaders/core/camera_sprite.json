@@ -1,0 +1,4 @@
+{ "vertex": "ufplus:camera_sprite", "fragment": "ufplus:camera_sprite",
+  "attributes": [ "Position" ],
+  "samplers": [ { "name": "Data" }, { "name": "Src" }, { "name": "Bright" }, { "name": "Atlas" } ],
+  "uniforms": [ { "name": "Lens", "type": "float", "count": 4, "values": [ 1.0, 1.0, 1.0, 0.0 ] } ] }

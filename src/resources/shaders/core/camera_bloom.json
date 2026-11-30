@@ -1,0 +1,6 @@
+{ "vertex": "ufplus:camera_grade", "fragment": "ufplus:camera_bloom",
+  "attributes": [ "Position" ],
+  "samplers": [ { "name": "Src" }, { "name": "Hi" } ],
+  "uniforms": [
+    { "name": "BloomP", "type": "float", "count": 4, "values": [ 0.0, 0.6, 0.4, 0.7 ] },
+    { "name": "Texel",  "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 0.0 ] } ] }

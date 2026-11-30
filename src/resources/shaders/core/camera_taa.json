@@ -1,0 +1,12 @@
+{ "vertex": "ufplus:camera_grade", "fragment": "ufplus:camera_taa",
+  "attributes": [ "Position" ],
+  "samplers": [ { "name": "Cur" }, { "name": "Hist" }, { "name": "Depth" } ],
+  "uniforms": [
+    { "name": "InvProj", "type": "matrix4x4", "count": 16, "values": [ 1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1 ] },
+    { "name": "Proj0", "type": "matrix4x4", "count": 16, "values": [ 1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1 ] },
+    { "name": "InvView", "type": "matrix4x4", "count": 16, "values": [ 1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1 ] },
+    { "name": "PrevView", "type": "matrix4x4", "count": 16, "values": [ 1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1 ] },
+    { "name": "PrevProj0", "type": "matrix4x4", "count": 16, "values": [ 1,0,0,0, 0,1,0,0, 0,0,1,0, 0,0,0,1 ] },
+    { "name": "CamDelta", "type": "float", "count": 4, "values": [ 0.0, 0.0, 0.0, 0.0 ] },
+    { "name": "TaaP",     "type": "float", "count": 4, "values": [ 0.9, 0.7, 0.25, 2.0 ] },
+    { "name": "Screen",   "type": "float", "count": 4, "values": [ 1.0, 1.0, 0.0, 0.0 ] } ] }

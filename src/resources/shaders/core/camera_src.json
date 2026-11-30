@@ -1,0 +1,16 @@
+{
+ "vertex": "ufplus:camera_grade",
+ "fragment": "ufplus:camera_src",
+ "attributes": [
+  "Position"
+ ],
+ "samplers": [
+  {
+   "name": "Bright"
+  },
+  {
+   "name": "Depth"
+  }
+ ],
+ "uniforms": []
+}
