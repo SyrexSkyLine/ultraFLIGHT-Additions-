@@ -1,0 +1,10 @@
+plugins { id 'java'; id 'net.neoforged.moddev' version '2.0.78' }
+version = '0.1.0'
+group = 'dev.uf.plus'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+sourceSets { stub { java { srcDir 'src/stub/java' } } }
+dependencies { compileOnly sourceSets.stub.output }
+neoForge { version = '21.1.235'
+  runs { client { client() } }
+  mods { ufplus { sourceSet sourceSets.main } } }
+repositories { mavenCentral() }
